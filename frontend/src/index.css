@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #F97316;
+  --color-secondary: #FB923C;
+  --color-dark: #1F2937;
+  --color-light: #F9FAFB;
+  --color-success: #22C55E;
+  --color-danger: #EF4444;
+}
+
+@layer base {
+  body {
+    @apply bg-light text-dark font-sans;
+  }
+}
